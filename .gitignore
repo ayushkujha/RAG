@@ -5,3 +5,5 @@ rag_storage.json
 .DS_Store
 .env
 chroma_db/
+data/
+
